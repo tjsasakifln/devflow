@@ -2,7 +2,7 @@
 
 Civil engineer educated at the University of São Paulo (USP/EESC), with postgraduate education in Data Science and Artificial Intelligence. Based in Brazil and interested in **international remote roles and collaborations** where domain expertise, software systems and delivery quality intersect.
 
-My focus is on translating complex engineering and business requirements into practical digital products: defining scope, shaping architecture, coordinating implementation and verifying the delivered behavior. I work with several AI coding agents in parallel: I define the scope, specs and acceptance criteria, and I review and validate every change before it is merged. Devflow is the tool I built to keep that process auditable.
+My focus is on translating complex engineering and business requirements into practical digital products: defining scope, shaping architecture, coordinating implementation and verifying the delivered behavior. I am a domain expert, not a traditional developer. Each product starts from a need I have seen in real engineering work. I specify it, build it with several AI coding agents running in parallel, and validate the solution as an engineer: every change goes through PRs, tests and CI before it is merged. Devflow is the tool I built to keep that process auditable.
 
 ## Selected work
 
