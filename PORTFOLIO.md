@@ -2,7 +2,7 @@
 
 Civil engineer educated at the University of São Paulo (USP/EESC), with postgraduate education in Data Science and Artificial Intelligence. Based in Brazil and interested in **international remote roles and collaborations** where domain expertise, software systems and delivery quality intersect.
 
-My focus is on translating complex engineering and business requirements into practical digital products: defining scope, shaping architecture, coordinating implementation and verifying the delivered behavior. The public repositories below show code, documentation and test structures. They do **not** imply that I personally authored every line of code.
+My focus is on translating complex engineering and business requirements into practical digital products: defining scope, shaping architecture, coordinating implementation and verifying the delivered behavior. I work with several AI coding agents in parallel: I define the scope, specs and acceptance criteria, and I review and validate every change before it is merged. Devflow is the tool I built to keep that process auditable.
 
 ## Selected work
 
@@ -27,4 +27,4 @@ I am interested in remote opportunities with international teams, including cons
 
 For an introduction, contact me through [LinkedIn](https://www.linkedin.com/in/tiagosasaki/) or [GitHub](https://github.com/tjsasakifln).
 
-**Interpretation note:** repository documentation describes current code and intended scope where stated. Any claims about completed deployments, measured performance or individual implementation responsibilities should be checked against direct evidence and discussed during technical review.
+Each repository states its current maturity and limits. I am happy to walk through any of them in a technical interview.
