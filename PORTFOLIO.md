@@ -2,12 +2,15 @@
 
 Civil engineer educated at the University of São Paulo (USP/EESC), with postgraduate education in Data Science and Artificial Intelligence. Based in Brazil and interested in **international remote roles and collaborations** where domain expertise, software systems and delivery quality intersect.
 
-My focus is on translating complex engineering and business requirements into practical digital products: defining scope, shaping architecture, coordinating implementation and verifying the delivered behavior. I am a domain expert, not a traditional developer. Each product starts from a need I have seen in real engineering work. I specify it, build it with several AI coding agents running in parallel, and validate the solution as an engineer: every change goes through PRs, tests and CI before it is merged. Devflow is the tool I built to keep that process auditable.
+I turn structural and construction workflows into software that engineering teams can test. I own the domain specification and acceptance criteria, use AI coding agents to implement against them, and verify the resulting behavior. I built Devflow to show reviewers what changed, what evidence exists and what still needs review.
+
+[Start with the current portfolio](https://github.com/tjsasakifln) · [Reproduce a Devflow review](https://github.com/tjsasakifln/tjsasakifln/blob/main/cases/devflow/README.md)
 
 ## Selected work
 
 | Project | What it demonstrates | Evidence and boundaries |
 | --- | --- | --- |
+| [Prumo](https://github.com/tjsasakifln/prumo) | Rust BIM modeling with one model identity across the desktop workflow and a read-only browser viewer | [English case study and CI captures](https://github.com/tjsasakifln/tjsasakifln/blob/main/cases/prumo.md). In development, without structural analysis or design certification. |
 | [Devflow](https://github.com/tjsasakifln/devflow) | TypeScript CLI for pre-PR checks, risk reporting and evidence-oriented workflows for assisted software development | [Architecture](ARCHITECTURE.md), [source](src/), [tests](test/), [package definition](package.json). Automated checks can reduce risk but do not guarantee correctness. |
 | [Modela Pro](https://github.com/tjsasakifln/modelapro) | Local-first Python system for real estate valuation workflows, statistical analysis, review and document generation | [Application modules](https://github.com/tjsasakifln/modelapro/tree/main/modules), [tests](https://github.com/tjsasakifln/modelapro/tree/main/tests), [security boundaries](https://github.com/tjsasakifln/modelapro/blob/main/SECURITY.md). No automatic professional certification or validated internet-facing deployment is claimed. |
 | [AEC-Tenders](https://github.com/tjsasakifln/AEC-Tenders) | TypeScript community-node integration for Brazilian public procurement data in n8n | [Node implementation](https://github.com/tjsasakifln/AEC-Tenders/blob/master/nodes/AecTenders/AecTenders.node.ts), [package](https://github.com/tjsasakifln/AEC-Tenders/blob/master/package.json), [tests](https://github.com/tjsasakifln/AEC-Tenders/tree/master/tests). External API availability and data freshness are not guaranteed. |
